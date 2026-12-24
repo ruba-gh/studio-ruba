@@ -18,9 +18,9 @@ def card(p):
 def grid():return '<div class="projects">'+''.join(card(p) for p in projects)+'</div>'
 def reel():
  def item(p):
-  return f'<a class="reel-card" href="project-{esc(p["id"])}.html" aria-label="View {esc(p["title"])}">{art(p)}<div class="reel-caption"><strong>{esc(p["title"])}</strong><span>{esc(p["category"])}</span></div></a>'
+  return f'<a class="reel-card" href="project-{esc(p["id"])}.html" aria-label="View {esc(p["title"])}">{art(p)}<span class="view-bubble" aria-hidden="true">View ↗</span><div class="reel-caption"><strong>{esc(p["title"])}</strong><span>{esc(p["category"])}</span></div></a>'
  # One horizontally scrollable strip, all projects accessible by touch, scrollbar and keyboard.
- return '<div class="reel-window" tabindex="0" aria-label="Scroll to explore all projects"><div class="reel-row">'+''.join(item(p) for p in projects)+'</div></div>'
+ return '<div class="reel-window" tabindex="0" aria-label="Scroll to explore all projects"><div class="reel-row">'+''.join(item(p) for p in projects[::2])+'</div><div class="reel-row second">'+''.join(item(p) for p in reversed(projects[1::2]))+'</div></div>' 
 def featured():
  ps=[p for p in projects if p['featured']];n=len(ps)
  slides=''.join(f'<article class="feature-slide {"active" if i==0 else ""}" data-slide="{i}"><a class="feature-art-link" href="project-{esc(p["id"])}.html" aria-label="View {esc(p["title"])}">{art(p)}</a><div class="feature-copy"><p class="eyebrow">{i+1:02d} / {n:02d} — {esc(p["category"])}</p><h3>{esc(p["title"])}</h3><p>{esc(p["summary"])}</p>{link("project-"+p["id"]+".html","Explore project")}</div></article>' for i,p in enumerate(ps))
