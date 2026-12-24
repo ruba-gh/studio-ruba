@@ -1,0 +1,52 @@
+[
+  {
+    "question": "What kind of projects do you take on?",
+    "answer": "Digital product design, UX research, websites, visual identities, interactive prototypes and creative front-end explorations. The exact scope is agreed before work starts.",
+    "category": "Services & deliverables"
+  },
+  {
+    "question": "How much does a project cost?",
+    "answer": "I use a scoped quote based on deliverables and complexity. You can see the reference rates and prepare an estimate on the <a class=\"mini-link\" href=\"pricing.html\">pricing page</a>.",
+    "category": "Pricing & delivery"
+  },
+  {
+    "question": "What is your payment policy?",
+    "answer": "A 50% deposit is required to begin. The remaining amount is due according to the agreed project terms before final delivery.",
+    "category": "Pricing & delivery"
+  },
+  {
+    "question": "How many revisions are included?",
+    "answer": "Two rounds of revisions per agreed design phase are included. Additional revisions or changes to the original scope are quoted separately.",
+    "category": "Pricing & delivery"
+  },
+  {
+    "question": "How long will my project take?",
+    "answer": "Timing depends on the scope, feedback and availability. Projects requested in fewer than five days are treated as rush work and require confirmation.",
+    "category": "Pricing & delivery"
+  },
+  {
+    "question": "Can I request just one part of the design process?",
+    "answer": "Yes. Research, user flows, wireframes, interface design and components can be scoped separately.",
+    "category": "Services & deliverables"
+  },
+  {
+    "question": "Do you develop websites or only design them?",
+    "answer": "I can create responsive front-end prototypes and discuss development needs. Larger builds, integrations and ongoing maintenance are scoped separately.",
+    "category": "Services & deliverables"
+  },
+  {
+    "question": "Can we collaborate or refer clients?",
+    "answer": "Yes. Studio Ruba has a referral partner program. Visit the <a class=\"mini-link\" href=\"partner.html\">Partner page</a> for details and the partner portal.",
+    "category": "Working together"
+  },
+  {
+    "question": "Will I receive the editable design files?",
+    "answer": "The exact handover files, ownership and access are agreed in the project scope. Final deliverables are shared according to the payment terms.",
+    "category": "Services & deliverables"
+  },
+  {
+    "question": "Can I hire you for a product design role?",
+    "answer": "Yes — the site is also my personal portfolio. View my work and use <a class=\"mini-link\" href=\"contact.html\">Contact</a> to prepare a collaboration or hiring inquiry.",
+    "category": "Collaboration"
+  }
+]

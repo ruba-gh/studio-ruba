@@ -1,0 +1,52 @@
+[
+  {
+    "name": "Persona",
+    "price": 60,
+    "unit": "deliverable"
+  },
+  {
+    "name": "Project scope",
+    "price": 60,
+    "unit": "deliverable"
+  },
+  {
+    "name": "User flow",
+    "price": 60,
+    "unit": "deliverable"
+  },
+  {
+    "name": "Wireframes — 5 screens",
+    "price": 300,
+    "unit": "5-screen set"
+  },
+  {
+    "name": "High-fidelity UI — 5 screens",
+    "price": 600,
+    "unit": "5-screen set"
+  },
+  {
+    "name": "Poster design",
+    "price": 40,
+    "unit": "design"
+  },
+  {
+    "name": "Small visual identity",
+    "price": 300,
+    "unit": "deliverable"
+  },
+  {
+    "name": "Brand guidelines",
+    "price": 800,
+    "unit": "deliverable"
+  },
+  {
+    "name": "Packaging design — starting at",
+    "price": 30,
+    "unit": "design"
+  },
+  {
+    "name": "Design component — per component",
+    "price": 10,
+    "unit": "component"
+  }
+]

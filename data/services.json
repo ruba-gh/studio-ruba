@@ -1,0 +1,62 @@
+[
+  {
+    "title": "Product & UX design",
+    "desc": "Turn your idea into a clear, usable digital product. I connect business goals and real user needs before designing the screen.",
+    "audience": "Founders and teams planning a new digital product or improving an existing journey.",
+    "problem": "Unclear user journeys, scattered requirements and interfaces that are difficult to use.",
+    "deliverables": [
+      "Research, personas & journeys",
+      "Information architecture & user flows",
+      "Wireframes and high-fidelity interfaces"
+    ],
+    "related": [
+      "with",
+      "daylily",
+      "penny-map"
+    ]
+  },
+  {
+    "title": "Web & interface design",
+    "desc": "Distinctive digital experiences with intuitive navigation, responsive layouts and purposeful interactions.",
+    "audience": "Independent brands and businesses that need a clearer, more useful website or interface.",
+    "problem": "Confusing navigation, inconsistent layouts and a digital experience that does not reflect the brand.",
+    "deliverables": [
+      "Portfolio and business websites",
+      "Interactive Figma prototypes",
+      "Design systems & components"
+    ],
+    "related": [
+      "laundry",
+      "bakery",
+      "violet-hour"
+    ]
+  },
+  {
+    "title": "Visual identity",
+    "desc": "A cohesive visual language that helps your brand feel recognisable everywhere it appears.",
+    "audience": "Small brands looking for a coherent visual language across touchpoints.",
+    "problem": "An inconsistent appearance across packaging, materials and communications.",
+    "deliverables": [
+      "Brand identity & guidelines",
+      "Packaging direction",
+      "Posters & visual assets"
+    ],
+    "related": [
+      "clay-kind"
+    ]
+  },
+  {
+    "title": "Creative development",
+    "desc": "Bridging design and development, with a focus on prototypes and thoughtful front-end execution.",
+    "audience": "Design-led projects that need an interactive prototype or thoughtfully executed front end.",
+    "problem": "The gap between a design concept and the experience people can actually interact with.",
+    "deliverables": [
+      "Responsive front-end prototypes",
+      "SwiftUI & interactive concepts",
+      "Motion and micro-interactions"
+    ],
+    "related": [
+      "tool"
+    ]
+  }
+]
